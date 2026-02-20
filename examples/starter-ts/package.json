@@ -11,10 +11,10 @@
         "@roxi/routify": "3.0.0-next.142",
         "@sveltejs/vite-plugin-svelte": "^2.0.0",
         "@tsconfig/svelte": "^5.0.0",
-        "svelte": "^3.55.1",
+        "svelte": "^5.51.5",
         "svelte-preprocess": "^5.0.1",
         "typescript": "^4.9.5",
-        "vite": "^4.0.0",
+        "vite": "^5.4.21",
         "svelte-check": "^3.0.3"
     }
 }
