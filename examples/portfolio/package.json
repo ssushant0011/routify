@@ -9,12 +9,12 @@
   "dependencies": {
     "@roxi/routify": "^3.0.0-next.53",
     "marked": "^4.0.0",
-    "axios": "^0.24.0"
+    "axios": "^0.30.3"
   },
   "devDependencies": {
     "@sveltejs/adapter-vercel": "^1.0.0-next.31",
     "@sveltejs/kit": "next",
-    "svelte": "^4.0.5"
+    "svelte": "^5.51.5"
   },
   "type": "module",
   "routify": {
